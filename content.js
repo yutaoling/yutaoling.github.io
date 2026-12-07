@@ -12,7 +12,7 @@ window.homepageContent = {
         { text: 'yutaoling@sii.edu.cn', address: 'yutaoling@sii.edu.cn' },
         { text: 'ytling26@m.fudan.edu.cn', address: 'ytling26@m.fudan.edu.cn' }
       ],
-      links: [{ text: 'GitHub', url: 'https://github.com/yutaoling' }, { text: 'Google Scholar', url: 'https://scholar.google.com/citations?user=bhM7yDkAAAAJ' }]
+      links: [{ text: 'GitHub', url: 'https://github.com/yutaoling' }, { text: 'Google Scholar', url: 'https://scholar.google.com/citations?user=bhM7yDkAAAAJ' }, { text: 'ORCID', url: 'https://orcid.org/0009-0008-2204-3905' }]
     },
     sections: {
       about: {
@@ -75,7 +75,7 @@ window.homepageContent = {
         { text: 'yutaoling@sii.edu.cn', address: 'yutaoling@sii.edu.cn' },
         { text: 'ytling26@m.fudan.edu.cn', address: 'ytling26@m.fudan.edu.cn' }
       ],
-      links: [{ text: 'GitHub', url: 'https://github.com/yutaoling' }, { text: 'Google Scholar', url: 'https://scholar.google.com/citations?user=bhM7yDkAAAAJ' }]
+      links: [{ text: 'GitHub', url: 'https://github.com/yutaoling' }, { text: 'Google Scholar', url: 'https://scholar.google.com/citations?user=bhM7yDkAAAAJ' }, { text: 'ORCID', url: 'https://orcid.org/0009-0008-2204-3905' }]
     },
     sections: {
       about: {
